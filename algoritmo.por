@@ -19,4 +19,8 @@ inicio
     leia(nota3)
     escreva("Digite a 4a nota: ")
     leia(nota4)
+
+    // ----- Etapa 2 (Integrante 2): calculo da media -----
+    media <- (nota1 + nota2 + nota3 + nota4) / 4
+    escreval("Media calculada: ", media)
 fimalgoritmo
