@@ -22,5 +22,20 @@ inicio
 
     // ----- Etapa 2 (Integrante 2): calculo da media -----
     media <- (nota1 + nota2 + nota3 + nota4) / 4
-    escreval("Media calculada: ", media)
+
+    // ----- Etapa 3 (Integrante 3): classificacao e saida -----
+    se media >= 7 entao
+        situacao <- "Aprovado"
+    senao
+        se media >= 5 entao
+            situacao <- "Em recuperacao"
+        senao
+            situacao <- "Reprovado"
+        fimse
+    fimse
+
+    escreval("------------------------")
+    escreval("Aluno: ", nome)
+    escreval("Media final: ", media)
+    escreval("Situacao: ", situacao)
 fimalgoritmo
